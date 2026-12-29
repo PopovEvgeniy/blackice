@@ -2,7 +2,7 @@
 
   The complex file cryptography tool (both encryption and decryption) by Popov Evgeniy Alekseyevich
 
-                          Version 2.5.8
+                          Version 2.5.9
 
 System requirements.
 
@@ -164,3 +164,4 @@ Version history.
 2.5.5-2.5.6: The small changes.
 2.5.7: The file processing has been improved.
 2.5.8: The small changes.
+2.5.9: The path processing has been improved.
